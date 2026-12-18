@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#080e1a" />
+    <title>QCD Atlas · Kinematic space</title>
+    <style>
+      /* STYLES */
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 44 44" width="42" height="42" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+              <stop stop-color="#8ffbe2" />
+              <stop offset="1" stop-color="#28b7f8" />
+            </linearGradient>
+          </defs>
+          <g stroke="url(#brand)" stroke-width="1.65">
+            <ellipse cx="22" cy="22" rx="19.3" ry="8.4" transform="rotate(-28 22 22)" />
+            <ellipse cx="22" cy="22" rx="19.3" ry="8.4" transform="rotate(32 22 22)" />
+            <ellipse cx="22" cy="22" rx="19.3" ry="8.4" transform="rotate(92 22 22)" />
+          </g>
+          <circle cx="22" cy="22" r="3.4" fill="#8afee2" />
+          <circle cx="37" cy="13" r="2.4" fill="#56d9ff" />
+        </svg>
+        <span>QCD <b>Atlas</b></span>
+      </div>
+      <nav aria-label="Views" id="views"></nav>
+      <div class="top-actions" id="actions"></div>
+    </header>
+    <main>
+      <section class="workspace">
+        <div class="space-top">
+          <div class="title-wrap">
+            <div id="heading"></div>
+            <div id="subtitle"></div>
+          </div>
+          <div id="axes"></div>
+        </div>
+        <div class="field" tabindex="0" aria-label="Interactive kinematic plot" aria-describedby="hint">
+          <canvas></canvas>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            role="img"
+            aria-label="Kinematic regions, lattice reach and evolution paths"
+          ></svg>
+        </div>
+        <div id="context"></div>
+        <div id="inspector" hidden></div>
+        <div class="bottom">
+          <div id="tools"></div>
+          <div id="hint"></div>
+        </div>
+      </section>
+      <aside id="panel" aria-label="Plot controls"></aside>
+      <button id="reopen" data-action="expand"></button>
+    </main>
+    <div id="popup" hidden></div>
+
+    <dialog id="guide"></dialog>
+    <div role="status" id="notice" hidden></div>
+    <script>
+      /* APP */
+    </script>
+  </body>
+</html>
